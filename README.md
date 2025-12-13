@@ -1,4 +1,4 @@
-# Project Name: AI sticker Generator
+# AI sticker Generator
 
 ![SS](public/mockup.jpg)
 
